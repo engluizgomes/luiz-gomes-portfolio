@@ -1745,3 +1745,31 @@ dialog.lb::backdrop{background:rgba(8,9,11,.92);backdrop-filter:blur(4px)}
   background:linear-gradient(#fff,#fff) 0 0/70% 10px no-repeat,linear-gradient(rgba(255,255,255,.75),rgba(255,255,255,.75)) 15% 24px/30% 10px no-repeat,linear-gradient(rgba(255,255,255,.6),rgba(255,255,255,.6)) 50% 48px/25% 10px no-repeat,linear-gradient(rgba(255,255,255,.5),rgba(255,255,255,.5)) 85% 72px/22% 10px no-repeat;border-radius:4px;opacity:.9}
 @media (max-width:900px){.hub-grid{grid-template-columns:1fr 1fr}.hc2,.hc2:nth-child(1),.hc2:nth-child(2){grid-column:span 1}.hc2:nth-child(1){grid-column:span 2}.hc2{min-height:240px}}
 @media (max-width:560px){.hub-grid{grid-template-columns:1fr}.hc2,.hc2:nth-child(1){grid-column:auto}}
+/* v17 — hub in the design-card language; hero photo never covered */
+.hub-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(16px,2vw,24px)}
+.hub-c.dc{flex:0 0 calc((100% - 2*clamp(16px,2vw,24px))/3);min-height:560px;grid-column:auto;padding:0;color:color-mix(in srgb,var(--c) 58%,#0E1014)}
+.hub-c .dc-client{font-family:var(--mono);font-size:.74rem;letter-spacing:.12em;text-transform:uppercase}
+.hub-c .dv-full{min-height:280px}
+.hub-c::after,.hub-c .hc2-go{display:none}
+.hub-gantt{background:linear-gradient(180deg,var(--cardbg),color-mix(in srgb,var(--c) 22%,#fff))}
+.hub-gantt::before{display:none}
+.hub-gantt i{position:absolute;left:var(--a);width:var(--w);height:14px;border-radius:99px;background:var(--c);opacity:.9}
+.hub-gantt i:nth-child(1){top:16%;opacity:.95}.hub-gantt i:nth-child(2){top:28%}.hub-gantt i:nth-child(3){top:40%;opacity:.7}.hub-gantt i:nth-child(4){top:52%;opacity:.8}.hub-gantt i:nth-child(5){top:64%;opacity:.6}.hub-gantt i:nth-child(6){top:64%;opacity:.75}
+.hub-gantt b{position:absolute;left:var(--a);top:var(--t);width:14px;height:14px;transform:rotate(45deg);background:color-mix(in srgb,var(--c) 70%,#fff)}
+.hub-c:hover .hub-gantt i{transform:translateX(6px);transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+@media (max-width:900px){.hub-c.dc{flex-basis:calc((100% - clamp(16px,2vw,24px))/2)}}
+@media (max-width:600px){.hub-grid{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;scroll-snap-type:x mandatory;margin-inline:calc(-1*var(--gut));padding:0 var(--gut) 8px;scrollbar-width:none}
+  .hub-grid::-webkit-scrollbar{display:none}.hub-c.dc{flex:0 0 80%;scroll-snap-align:center;min-height:480px}}
+/* the light zone no longer slides over the hero, so the portrait is never cut */
+.zone:not(.sub){margin-top:0}
+.zone .tech-intro{display:none}
+.hero2::after{display:none}
+@media (min-width:901px){
+  .h2-photo{bottom:0;overflow:hidden;-webkit-mask-image:linear-gradient(to bottom,#000 68%,transparent 98%);mask-image:linear-gradient(to bottom,#000 68%,transparent 98%)}
+  .h2-photo img{-webkit-mask-image:none;mask-image:none}
+}
+.hub-grid{row-gap:clamp(20px,2.4vw,32px)}
+.hub-phone{background:linear-gradient(180deg,var(--cardbg),color-mix(in srgb,var(--c) 30%,#fff))}
+.hub-phone::before{display:none}
+.hub-phone img{position:absolute;inset:auto;left:50%;top:24px;bottom:auto;width:52%;height:auto;object-fit:contain;transform:translateX(-50%) rotate(-3deg);border-radius:22px;border:6px solid #1B1410;box-shadow:0 30px 50px -20px rgba(60,30,10,.5)}
+.hub-c:hover .hub-phone img{transform:translateX(-50%) rotate(0) translateY(-8px)}
