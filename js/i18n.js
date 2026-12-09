@@ -349,3 +349,13 @@ Object.assign(window.I18N.pt,{"h2.tag":"Lidero projetos, produtos e operações 
 Object.assign(window.I18N.en,{"swipe":"Swipe","menu.open":"Open menu","menu.close":"Close menu","career.lede.m":"Tap any role to read the story behind it."});
 Object.assign(window.I18N.pt,{"swipe":"Deslize","menu.open":"Abrir menu","menu.close":"Fechar menu","career.lede.m":"Toque em um cargo para ler a história por trás."});
 Object.assign(window.I18N.en,{"foot.src":"Source code"});Object.assign(window.I18N.pt,{"foot.src":"Código-fonte"});
+Object.assign(window.I18N.en,{"nav.sites":"Sites","w.eyebrow":"Websites","w.title":"Sites I designed and built","w.lede":"From brand to code and launch: hand-written HTML, CSS and JavaScript, live on Vercel.","w.visit":"Visit site",
+"w.li.t":"Aesthetics clinic · Natal, Brazil","w.li.d":"Brand and website for a biomedical aesthetics clinic: a calm, premium look built around her name, with treatments, how it works, FAQ and booking on WhatsApp.",
+"w.lk.t":"Cleaning, maintenance & works · Natal, Brazil","w.lk.d":"Site for LK Serviços, the company I run: a story-led home page, one page per service line, including hospital cleaning and demolition, and quotes straight to WhatsApp.",
+"w.cc.t":"Creative agency · Australia","w.cc.d":"Bilingual site for the creative agency I'm building in Australia: services, a filterable portfolio, our story and a pricing calculator that turns into a quote request."});
+Object.assign(window.I18N.pt,{"nav.sites":"Sites","w.eyebrow":"Sites","w.title":"Sites que desenhei e desenvolvi","w.lede":"Da marca ao código e à publicação: HTML, CSS e JavaScript escritos à mão, no ar pela Vercel.","w.visit":"Ver site",
+"w.li.t":"Clínica de estética · Natal/RN","w.li.d":"Marca e site para uma clínica de estética avançada: visual calmo e premium construído a partir do nome dela, com tratamentos, como funciona, dúvidas e agendamento pelo WhatsApp.",
+"w.lk.t":"Limpeza, conservação e obras · Natal/RN","w.lk.d":"Site da LK Serviços, empresa que eu dirijo: home contada como história, uma página para cada linha de serviço, incluindo limpeza hospitalar e demolição, e orçamento direto no WhatsApp.",
+"w.cc.t":"Agência criativa · Austrália","w.cc.d":"Site bilíngue da agência criativa que estou construindo na Austrália: serviços, portfólio com filtros, nossa história e uma calculadora de preços que vira pedido de orçamento."});
+Object.assign(window.I18N.en,{"w.tg.book":"WhatsApp booking","w.tg.pages":"6 pages","w.tg.seo":"Local SEO","w.tg.quote":"WhatsApp quotes","w.tg.calc":"Pricing calculator"});
+Object.assign(window.I18N.pt,{"w.tg.book":"Agendamento no WhatsApp","w.tg.pages":"6 páginas","w.tg.seo":"SEO local","w.tg.quote":"Orçamento no WhatsApp","w.tg.calc":"Calculadora de preços"});
