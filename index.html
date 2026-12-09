@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-lang="en">
+<html lang="en" data-lang="en" data-page="home">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -17,6 +17,9 @@
 <script>
 (function(){var r=document.documentElement;try{var q=new URLSearchParams(location.search).get("lang");var l=q||localStorage.getItem("lg-lang");if(l==="pt"||l==="en"){r.dataset.lang=l;r.lang=l==="pt"?"pt-BR":"en"}var t=localStorage.getItem("lg-theme");if(t)r.dataset.theme=t}catch(e){}})();
 </script>
+<script>
+(function(){var m={fusion:"/work#fusion",work:"/work",stories:"/work#stories",design:"/design",sites:"/sites",video:"/video",how:"/career",career:"/career#career",education:"/career#education"};var h=location.hash.slice(1);if(m[h]){var u=m[h].split("#");location.replace(u[0]+location.search+(u[1]?"#"+u[1]:""))}})();
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap">
@@ -26,15 +29,15 @@
 <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 
 <nav class="pill" aria-label="Main">
-  <a class="pill-name" href="#top">Luiz Gomes</a>
-  <a class="pill-l" href="#highlights" data-i18n="nav.highlights">Highlights</a>
-  <a class="pill-l" href="#work" data-i18n="nav.work">Work</a>
-  <a class="pill-l" href="#design" data-i18n="nav.design">Design</a>
-  <a class="pill-l" href="#sites" data-i18n="nav.sites">Sites</a>
-  <a class="pill-l" href="#career" data-i18n="nav.career">Career</a>
+  <a class="pill-name" href="/">Luiz Gomes</a>
+  <a class="pill-l" href="/work" data-i18n="nav.work"></a>
+  <a class="pill-l" href="/design" data-i18n="nav.design"></a>
+  <a class="pill-l" href="/sites" data-i18n="nav.sites"></a>
+  <a class="pill-l" href="/video" data-i18n="nav.video"></a>
+  <a class="pill-l" href="/career" data-i18n="nav.career"></a>
   <a class="pill-l" href="https://linkedin.com/in/engluizgomes" target="_blank" rel="noopener">LinkedIn</a>
   <a class="pill-l" href="https://github.com/engluizgomes" target="_blank" rel="noopener">GitHub</a>
-  <a class="pill-l cta" href="#contact" data-i18n="nav.contact">Get in touch</a>
+  <a class="pill-l cta" href="/#contact" data-i18n="nav.contact">Get in touch</a>
   <span class="pill-tools">
     <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="msheet" aria-label="Open menu"><i></i><i></i></button>
     <span class="lang" role="group" aria-label="Language">
@@ -49,14 +52,13 @@
 
 <div class="msheet" id="msheet" hidden>
   <nav aria-label="Mobile">
-    <a href="#highlights" data-i18n="nav.highlights">Highlights</a>
-    <a href="#work" data-i18n="nav.work">Work</a>
-    <a href="#stories" data-i18n="st.eyebrow">More stories</a>
-    <a href="#design" data-i18n="nav.design">Design</a>
-    <a href="#sites" data-i18n="nav.sites">Websites</a>
-    <a href="#career" data-i18n="nav.career">Career</a>
-    <a href="#education" data-i18n="e.eyebrow">Education</a>
-    <a href="#contact" data-i18n="nav.contact">Get in touch</a>
+    <a href="/" data-i18n="nav.home">Home</a>
+    <a href="/work" data-i18n="nav.work"></a>
+    <a href="/design" data-i18n="nav.design"></a>
+    <a href="/sites" data-i18n="nav.sites"></a>
+    <a href="/video" data-i18n="nav.video"></a>
+    <a href="/career" data-i18n="nav.career"></a>
+    <a href="/#contact" data-i18n="nav.contact">Get in touch</a>
   </nav>
   <a class="ms-li" href="https://linkedin.com/in/engluizgomes" target="_blank" rel="noopener">LinkedIn ↗</a>
   <a class="ms-li" href="https://github.com/engluizgomes" target="_blank" rel="noopener">GitHub ↗</a>
@@ -74,7 +76,7 @@
       <a href="https://linkedin.com/in/engluizgomes" target="_blank" rel="noopener" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.4c0-1.3-.02-2.95-1.8-2.95-1.8 0-2.08 1.4-2.08 2.86V21H9z"/></svg><span>LinkedIn</span></a>
     </div></div>
     <div class="h2-build">
-      <a class="h2-card" href="#work" aria-label="Fusion Clinic case study">
+      <a class="h2-card" href="/work" aria-label="Fusion Clinic case study">
         <span class="h2-shot"><img src="assets/img/fusion-mobile-book.jpg" alt="" loading="eager"></span>
         <span class="h2-meta"><span><b>✳</b> FUSION CLINIC</span><span data-i18n="h2.case">/ Live case</span></span>
       </a>
@@ -92,7 +94,7 @@
   </div>
 </header>
 
-<div class="tech" id="tech">
+<div class="zone" id="tech">
 <div class="tech-intro" aria-hidden="true"><span class="au a1"></span><span class="au a2"></span><span class="au a3"></span></div>
 <div class="marquee" aria-label="Companies">
   <span class="mq-label" data-i18n="marquee">Worked with</span>
@@ -110,384 +112,26 @@
     <div class="hud" data-reveal>
       <div class="hud-top"><p class="hud-t"><i></i><span data-i18n="hud.title">Career at a glance</span></p><p class="hud-meta"><span>PM → CTO</span><span>PMI mentor</span><span data-i18n="hud.upd">Updated Oct 2026</span></p></div>
       <div class="hud-row">
-      <div class="hc" style="--k:var(--k-p)"><p class="hv"><span class="num" data-to="9">9</span><small>+</small></p><p class="hl2" data-i18n="hud.years">years leading projects</p><svg class="hs" viewBox="0 0 80 24" preserveAspectRatio="none"><path d="M0 22 L10 20 L20 18 L30 17 L40 13 L50 12 L60 8 L70 6 L80 2"/></svg></div>
+      <div class="hc" style="--k:var(--k-p)"><p class="hv"><span class="num" data-to="8">8</span><small>+</small></p><p class="hl2" data-i18n="hud.years">years leading projects</p><svg class="hs" viewBox="0 0 80 24" preserveAspectRatio="none"><path d="M0 22 L10 20 L20 18 L30 17 L40 13 L50 12 L60 8 L70 6 L80 2"/></svg></div>
       <div class="hc" style="--k:var(--k-o)"><p class="hv"><span class="num" data-to="4">4</span><small></small></p><p class="hl2" data-i18n="hud.countries">countries · BR AR AU ES</p><span class="hb"><i style="--h:60%"></i><i style="--h:35%"></i><i style="--h:80%"></i><i style="--h:45%"></i></span></div>
       <div class="hc" style="--k:var(--k-d)"><p class="hv">−<span class="num" data-to="25">25</span><small>%</small></p><p class="hl2" data-i18n="hud.rework">less manual rework</p><span class="hp"><i style="--v:75%"></i></span></div>
       <div class="hc" style="--k:var(--k-d)"><p class="hv"><span class="num" data-to="12">12</span><small>+</small></p><p class="hl2" data-i18n="hud.states">states use our dashboards</p><span class="hb"><i style="--h:30%"></i><i style="--h:50%"></i><i style="--h:45%"></i><i style="--h:70%"></i><i style="--h:65%"></i><i style="--h:95%"></i></span></div>
-      <div class="hc" style="--k:var(--k-o)"><p class="hv"><span class="num" data-to="12">12</span><small>+</small></p><p class="hl2" data-i18n="hud.sites">sites run in Melbourne</p><span class="hg"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+      <div class="hc" style="--k:var(--k-o)"><p class="hv"><span class="num" data-to="16">16</span><small></small></p><p class="hl2" data-i18n="hud.sites">sites run in Melbourne</p><span class="hg"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
       <div class="hc" style="--k:var(--k-p)"><p class="hv"><span class="num" data-to="1">1</span><small>st</small></p><p class="hl2" data-i18n="hud.ws">RN startup on Web Summit stage</p><span class="hw">Lisboa · 2023</span></div>
       </div>
     </div>
   </div>
 </section>
 
-
-<section class="sec" id="work">
+<section class="sec hub" id="explore">
   <div class="wrap">
-    <p class="eyebrow center" data-reveal data-i18n="work.eyebrow">Selected work</p>
-    <h2 class="sec-h center" data-reveal data-i18n="work.title">Products I helped build</h2>
-
-    <article class="live" id="fusion">
-      <span class="live-glow lg1" aria-hidden="true"></span><span class="live-glow lg2" aria-hidden="true"></span>
-      <header class="live-top" data-reveal>
-        <p class="live-pill"><i></i><span data-i18n="lv.pill">Live case</span> · Fusion Clinic · <span data-i18n="fc.tag">Healthtech · Marketplace · 2023–2024</span></p>
-        <h3 class="live-h" data-i18n="fc.st">Empty consulting rooms, booked by the hour</h3>
-        <p class="live-sub" data-i18n="fc.ss">How we built a healthcare marketplace from the first wireframe to the Web Summit Lisbon stage.</p>
-        <p class="live-lede" data-i18n="fc.lede">An “Airbnb” for medical offices.</p>
-      </header>
-
-      <nav class="chapters" aria-label="Case chapters">
-        <a href="#ch-product"><b>01</b><span data-i18n="ch.1">Product</span></a>
-        <a href="#ch-process"><b>02</b><span data-i18n="ch.2">Process</span></a>
-        <a href="#ch-blueprint"><b>03</b><span data-i18n="ch.3">Blueprint</span></a>
-        <a href="#ch-heat"><b>04</b><span data-i18n="ch.5">Heatmap</span></a>
-        <a href="#proto"><b>05</b><span data-i18n="ch.4">Prototype</span></a>
-      </nav>
-
-      <div class="chapter" id="ch-product">
-        <div class="stage fusion" id="fusionStage">
-      <span class="blob b1" aria-hidden="true"></span><span class="blob b2" aria-hidden="true"></span>
-      <div class="laptop" data-par="-40">
-        <div class="lid"><span class="cam" aria-hidden="true"></span>
-          <div class="screen"><span class="pan" role="img" aria-label="Fusion Clinic desktop: room page with photo gallery, amenities, price card and weekly booking calendar" style="background-image:url(assets/img/fusion-desktop-room.jpg)"></span></div>
-        </div>
-        <div class="base"></div>
-      </div>
-      <div class="phone" data-par="28">
-        <div class="ph-screen"><span class="notch" aria-hidden="true"></span><span class="still" role="img" aria-label="Fusion Clinic mobile: Sala Fusion 04 in Natal, from R$ 30 per hour, with a fixed Book button" style="background-image:url(assets/img/fusion-mobile-book.jpg)"></span></div>
-      </div>
-      <span class="tagchip t1"><span class="ti"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/></svg></span><span><b data-i18n="fc.cap1a">Desktop</b><small data-i18n="fc.cap1b">Room page and weekly calendar</small></span></span>
-      <span class="tagchip t2"><span class="ti"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></svg></span><span><b data-i18n="fc.cap2a">Mobile</b><small data-i18n="fc.cap2b">Rooms from R$ 30/h</small></span></span>
-    </div>
-        <div class="case-body live-body">
-      <div class="case-intro" data-reveal>
-        <dl class="facts">
-          <div><dt data-i18n="fc.role.k">Role</dt><dd data-i18n="fc.role.v">Co-founder &amp; CTO</dd></div>
-          <div><dt data-i18n="fc.when.k">Timeline</dt><dd data-i18n="fc.when.v">Mar 2023 – Dec 2024</dd></div>
-          <div><dt data-i18n="fc.team.k">Team</dt><dd data-i18n="fc.team.v">Outsourced dev squad</dd></div>
-          <div><dt data-i18n="fc.where.k">Where</dt><dd data-i18n="fc.where.v">Natal, Brazil</dd></div>
-        </dl>
-      </div>
-      <div class="psm">
-        <div data-reveal><h4 data-i18n="fc.p.t">Problem</h4><p data-i18n="fc.p.d">Early-career health professionals need a place to see patients, but their own office means fixed rent, furniture and reception. Meanwhile clinics have rooms sitting empty for hours every week.</p></div>
-        <div data-reveal><h4 data-i18n="fc.s.t">Solution</h4><p data-i18n="fc.s.d">A marketplace with search by neighbourhood, a page for each room with photos and amenities, an hourly calendar and online booking. Clinics earn from idle hours; professionals pay only for the time they use.</p></div>
-        <div data-reveal><h4 data-i18n="fc.m.t">My part</h4><p data-i18n="fc.m.d">Discovery and backlog prioritisation, search and booking flows, managing the development squad, the UX/UI redesign and launch. I also created the brand's social media.</p></div>
-      </div>
-    </div>
-      </div>
-
-      <div class="chapter" id="ch-process">
-        <div class="ch-head" data-reveal>
-          <p class="ch-tag"><b>02</b> <span data-i18n="ch.2">Process</span></p>
-          <h3 class="ch-h"><span data-i18n="ph.h1">From the first interview to the live product:</span> <em data-i18n="ph.h2">six phases of thinking, testing and building</em> <span data-i18n="ph.h3">to make booking a room effortless.</span></h3>
-        </div>
-        <div class="phases">
-          <article class="phase">
-            <header><h4 data-i18n="ph.d">Discovery</h4><span class="pn">01</span></header>
-            <ul><li data-i18n="ph.d1">User interviews</li><li data-i18n="ph.d2">Problem definition</li><li data-i18n="ph.d3">Competitor analysis</li></ul>
-          </article>
-          <article class="phase hot">
-            <header><h4 data-i18n="ph.b">Branding</h4><span class="pn">02</span></header>
-            <ul><li data-i18n="ph.b1">Logo & identity</li><li data-i18n="ph.b2">Social launch</li><li data-i18n="ph.b3">Brand in context</li></ul>
-          </article>
-          <article class="phase">
-            <header><h4 data-i18n="ph.u">UX Design</h4><span class="pn">03</span></header>
-            <ul><li data-i18n="ph.u1">User flows</li><li data-i18n="ph.u2">Wireframes</li><li data-i18n="ph.u3">Information architecture</li></ul>
-          </article>
-          <article class="phase hot">
-            <header><h4 data-i18n="ph.i">UI Design</h4><span class="pn">04</span></header>
-            <ul><li data-i18n="ph.i1">Colour & type</li><li data-i18n="ph.i2">High-fidelity screens</li><li data-i18n="ph.i3">Annotated hand-off</li></ul>
-          </article>
-          <article class="phase">
-            <header><h4 data-i18n="ph.l">Build & Launch</h4><span class="pn">05</span></header>
-            <ul><li data-i18n="ph.l1">Outsourced dev squad</li><li data-i18n="ph.l2">Usability tests</li><li data-i18n="ph.l3">Web Summit Lisbon</li></ul>
-          </article>
-          <article class="phase hot">
-            <header><h4 data-i18n="ph.m">Match AI</h4><span class="pn">06</span></header>
-            <ul><li data-i18n="ph.m1">AI room suggestions</li><li data-i18n="ph.m2">Matched to each professional's needs</li><li data-i18n="ph.m3">Ranked by fit</li></ul>
-          </article>
-        </div>
-      </div>
-
-      <div class="chapter" id="ch-blueprint">
-        <div class="bp-wrap">
-          <div class="bp" id="bp" role="img" aria-label="The Fusion Clinic room page being sketched live: grid, wireframe, annotations and final UI"></div>
-          <div class="bp-side" data-reveal>
-            <p class="ch-tag"><b>03</b> <span data-i18n="ch.3">Blueprint</span></p>
-            <h3 class="ch-h sm" data-i18n="fc.flow">Annotated booking flow handed to the development team</h3>
-            <p class="bp-note" data-i18n="bp.note">Rebuilt from the original Figma file: Inter, #FF5900 to #FF0000 gradient, #636363 text and the red hand-off notes.</p>
-            <div class="swatches"><span style="--s:#FF5900">FF5900</span><span style="--s:#FF0000">FF0000</span><span style="--s:#636363">636363</span><span style="--s:#FF385C">FF385C</span></div>
-            <ul class="chips">
-          <li data-i18n="f.1">Search by location</li><li data-i18n="f.2">Room gallery</li><li data-i18n="f.3">Amenities</li><li data-i18n="f.4">Hourly calendar</li><li data-i18n="f.5">Order summary &amp; payment</li><li data-i18n="f.6">WhatsApp support</li><li data-i18n="f.7">Desktop + mobile</li>
-        </ul>
-            <div class="bp-actions"><button class="btn ghost" type="button" id="openFusion2" data-i18n="fc.open">View all screens</button><button class="btn ghost" type="button" id="bpReplay" data-i18n="bp.replay">Replay sketch</button></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="chapter" id="ch-heat">
-        <div class="hm-wrap">
-          <div class="hm-side" data-reveal>
-            <p class="ch-tag"><b>04</b> <span data-i18n="ch.5">Heatmap</span></p>
-            <h3 class="hm-h"><span data-i18n="hm.h1">Revealing what professionals see.</span> <em data-i18n="hm.h2">And miss.</em></h3>
-            <p class="hm-p" data-i18n="hm.p">We used Microsoft Clarity session recordings and heatmaps, alongside user tests, to see where professionals looked, clicked and stopped scrolling on the room page, and to decide what to redesign next.</p>
-            <div class="hm-tabs" role="tablist" aria-label="Heatmap type">
-              <button type="button" role="tab" data-mode="attention" aria-selected="true" data-i18n="hm.t1">Attention</button>
-              <button type="button" role="tab" data-mode="clicks" aria-selected="false" data-i18n="hm.t2">Clicks</button>
-              <button type="button" role="tab" data-mode="scroll" aria-selected="false" data-i18n="hm.t3">Scroll depth</button>
-            </div>
-            <p class="hm-legal" data-i18n="hm.legal">Values shown are illustrative.</p>
-          </div>
-          <div class="hm" id="hm" data-reveal>
-            <div class="hm-bar"><i></i><i></i><i></i><span>fusionclinic.com.br / sala-fusion-04</span><b class="hm-live"><em></em>Clarity</b></div>
-            <div class="hm-view" id="hmView">
-              <img src="assets/img/fusion-desktop-room.jpg" alt="Fusion Clinic room page with an attention heatmap over it" loading="lazy">
-              <canvas id="hmCanvas" aria-hidden="true"></canvas>
-              <div class="hm-scale" aria-hidden="true"><span class="hm-knob" id="hmKnob"></span></div>
-              <div class="hm-line" id="hmLine" aria-hidden="true"></div>
-              <div class="hm-tip" id="hmTip" aria-live="polite">
-                <span class="hm-badge" id="hmBadge">Higher attention</span>
-                <p class="hm-big"><b id="hmPct">34%</b></p>
-                <p class="hm-what" id="hmWhat">of users' time is spent on the photo gallery.</p>
-                <dl><div><dt data-i18n="hm.avg1">Avg. time here</dt><dd id="hmT1">21.4s</dd></div><div><dt data-i18n="hm.avg2">Avg. time on page</dt><dd>58.2s</dd></div></dl>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="chapter proto" id="proto">
-        <div class="proto-head" data-reveal>
-          <div><p class="ch-tag"><b>05</b> <span data-i18n="ch.4">Prototype</span></p><h3 class="ch-h sm" data-i18n="pr.title">Step inside the product</h3><p class="proto-sub" data-i18n="pr.sub">Tap the phone or pick a step.</p></div>
-          <button class="btn ghost" type="button" id="openFusion3" data-i18n="fc.open">View all screens</button>
-        </div>
-        <div class="proto-stage">
-        <span class="glow g1" aria-hidden="true"></span><span class="glow g2" aria-hidden="true"></span>
-
-        <!-- floating UI pieces, each tied to a step -->
-        <div class="fl fl-search" data-step="0" aria-hidden="true"><span class="ico-pin"></span><span class="typed" data-typed>Natal, Lagoa Nova</span><span class="caret"></span></div>
-        <div class="fl fl-date" data-step="0" aria-hidden="true"><span>21 Mar. 2024</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#F26B21" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div>
-        <div class="fl fl-price" data-step="1" aria-hidden="true"><small>A partir de</small><b>R$ 30,00<em>/h</em></b><span class="cta">Reservar</span></div>
-        <div class="fl fl-amen" data-step="1" aria-hidden="true"><span>✓ Wi-Fi</span><span>✓ Água e Café</span><span>✓ Estacionamento</span><span>✓ Ambiente Privilegiado</span></div>
-        <div class="fl fl-cal" data-step="2" aria-hidden="true">
-          <div class="fc-days"><span>SEG<br><b>21</b></span><span class="on">TER<br><b>22</b></span><span>QUA<br><b>23</b></span><span>QUI<br><b>24</b></span></div>
-          <div class="fc-slots"><i>08h</i><i class="sel">09h</i><i class="sel">10h</i><i class="sel">11h</i><i class="sel">12h</i><i>13h</i></div>
-        </div>
-        <div class="fl fl-total" data-step="2" aria-hidden="true"><small>4 horas</small><b>R$ 120,00</b></div>
-        <div class="fl fl-mail" data-step="3" aria-hidden="true"><span class="mi"><img src="assets/img/fusion-logo.png" alt=""></span><div><b>Maria Luisa</b><p>Excelente notícia! Temos uma nova reserva confirmada no seu espaço.</p></div></div>
-        <div class="fl fl-ok" data-step="3" aria-hidden="true"><span class="ck">✓</span><b>Reserva confirmada</b></div>
-
-        <!-- the phone: a working mini version of the app -->
-        <div class="dev" id="dev">
-          <div class="dev-scr">
-            <span class="island" aria-hidden="true"></span>
-            <div class="app-bar"><img src="assets/img/fusion-logo.png" alt="Fusion"><span class="ab-r"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#F26B21" stroke-width="2.4"><circle cx="11" cy="11" r="6"/><path d="m20 20-4-4"/></svg><span class="ab-m">≡<i>G</i></span></span></div>
-            <div class="views" id="views">
-              <!-- 0 search -->
-              <section class="v v0" aria-label="Busca">
-                <img class="v0-bg" src="assets/img/room-1.jpg" alt="">
-                <div class="v0-card">
-                  <p class="v0-h">Encontre um consultório perto dos seus pacientes</p>
-                  <label class="inp"><span class="ico-pin"></span><span class="typed" data-typed>Natal, Lagoa Nova</span></label>
-                  <label class="inp"><span>21 Mar. 2024</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#F26B21" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></label>
-                  <button type="button" class="pbtn" data-go="1">Buscar</button>
-                </div>
-              </section>
-              <!-- 1 room -->
-              <section class="v v1" aria-label="Sala">
-                <div class="v-scroll">
-                  <h4>Sala Fusion 04</h4><p class="loc"><span class="ico-pin"></span>Natal, Lagoa Nova</p>
-                  <div class="gal"><img src="assets/img/room-1.jpg" alt="Sala Fusion 04"><img src="assets/img/room-2.jpg" alt=""><img src="assets/img/room-1.jpg" alt="" style="object-position:80% 50%"><span class="more">+7 📷</span></div>
-                  <ul class="amen"><li>Ambiente Privilegiado</li><li>Wi-Fi</li><li>Água e Café</li><li>Estacionamento</li></ul>
-                </div>
-                <div class="foot"><div><small>A partir de</small><b>R$ 30,00<em>/h</em></b></div><button type="button" class="pbtn" data-go="2">Reservar</button></div>
-              </section>
-              <!-- 2 schedule -->
-              <section class="v v2" aria-label="Agenda">
-                <div class="v-scroll">
-                  <h4>Escolha os horários</h4><p class="loc">Sala Fusion 04 · Março 2024</p>
-                  <div class="days"><button type="button">SEG<b>21</b></button><button type="button" class="on">TER<b>22</b></button><button type="button">QUA<b>23</b></button><button type="button">QUI<b>24</b></button><button type="button">SEX<b>25</b></button></div>
-                  <div class="slots" id="slots"><button type="button">07h – 08h</button><button type="button">08h – 09h</button><button type="button">09h – 10h</button><button type="button">10h – 11h</button><button type="button">11h – 12h</button><button type="button">12h – 13h</button><button type="button">13h – 14h</button><button type="button">14h – 15h</button></div>
-                </div>
-                <div class="foot"><div><small id="hrs">0 horas</small><b id="tot">R$ 0,00</b></div><button type="button" class="pbtn" data-go="3">Confirmar</button></div>
-              </section>
-              <!-- 3 confirmed -->
-              <section class="v v3" aria-label="Confirmação">
-                <div class="v-scroll">
-                  <div class="okbig"><span>✓</span></div>
-                  <h4 class="c">Reserva confirmada</h4><p class="loc c">Seu espaço está preparado e esperando por você.</p>
-                  <div class="sum"><div><small>Check-in</small><b>Ter, 22 Mar · 09:00</b></div><div><small>Checkout</small><b>Ter, 22 Mar · 13:00</b></div><div class="t"><small>Total</small><b id="tot2">R$ 120,00</b></div></div>
-                </div>
-                <div class="foot"><button type="button" class="pbtn ghost" data-go="0">Nova busca</button></div>
-              </section>
-            </div>
-            <span class="tap" id="tap" aria-hidden="true"></span>
-          </div>
-        </div>
-      </div>
-
-      <div class="steps" role="tablist" aria-label="Prototype steps">
-        <button type="button" role="tab" data-step="0" aria-selected="true"><i></i><span data-i18n="pr.s0">Search</span></button>
-        <button type="button" role="tab" data-step="1" aria-selected="false"><i></i><span data-i18n="pr.s1">Room</span></button>
-        <button type="button" role="tab" data-step="2" aria-selected="false"><i></i><span data-i18n="pr.s2">Schedule</span></button>
-        <button type="button" role="tab" data-step="3" aria-selected="false"><i></i><span data-i18n="pr.s3">Confirmed</span></button>
-      </div>
-      </div>
-    </article>
-  </div>
-</section>
-
-<section class="sec stories" id="stories">
-  <div class="wrap">
-    <div class="sh"><p class="eyebrow" data-reveal data-i18n="st.eyebrow">More stories</p><h2 class="sec-h" data-reveal data-i18n="st.title">Every role had a problem to solve</h2><p class="lede" data-reveal data-i18n="st.lede">Each one below starts with the problem and ends with what changed.</p></div>
-    <div class="story-list" id="storyList"></div>
-  </div>
-</section>
-
-<section class="sec design" id="design">
-  <div class="wrap">
-    <div class="d-head">
-      <div><p class="eyebrow" data-reveal data-i18n="d.eyebrow">Design</p><h2 class="sec-h" data-reveal data-i18n="d.title">Brand, social &amp; editorial</h2></div>
-      <p class="d-lede" data-reveal data-i18n="d.lede">Identity, social media and editorial work for clients in health, education, fashion and services.</p>
-    </div>
-    <div class="filters" role="group" aria-label="Filter">
-      <button type="button" data-f="all" aria-pressed="true" data-i18n="d.all">All</button>
-      <button type="button" data-f="brand" aria-pressed="false" data-i18n="d.brand">Brand identity</button>
-      <button type="button" data-f="social" aria-pressed="false" data-i18n="d.social">Social media</button>
-      <button type="button" data-f="editorial" aria-pressed="false" data-i18n="d.editorial">Editorial</button>
-    </div>
-    <div class="dgrid-w" id="dgrid"></div>
-  </div>
-</section>
-
-<section class="sec webs-sec" id="sites">
-  <div class="wrap">
-    <div class="d-head">
-      <div><p class="eyebrow" data-reveal data-i18n="w.eyebrow">Websites</p><h2 class="sec-h" data-reveal data-i18n="w.title">Sites I designed and built</h2></div>
-      <p class="d-lede" data-reveal data-i18n="w.lede">From brand to code and launch: hand-written HTML, CSS and JavaScript, live on Vercel.</p>
-    </div>
-    <div class="webs">
-    <article class="web" style="--ac:#B08A5B" data-reveal>
-      <a class="web-shot" href="https://lidiane-gomes-estetica.vercel.app/" target="_blank" rel="noopener" aria-label="Lidiane Gomes: open site">
-        <div class="web-desk"><div class="web-bar"><i></i><i></i><i></i><span>lidiane-gomes-estetica.vercel.app</span></div><img src="assets/img/sites/lidiane-desk.jpg" alt="Lidiane Gomes home page on desktop" loading="lazy" width="1200" height="750"></div>
-        <div class="web-mob"><img src="assets/img/sites/lidiane-mob.jpg" alt="Lidiane Gomes home page on mobile" loading="lazy" width="390" height="844"></div>
-      </a>
-      <div class="web-body">
-        <p class="ek" data-i18n="w.li.t"></p>
-        <h3>Lidiane Gomes</h3>
-        <p class="web-d" data-i18n="w.li.d"></p>
-        <ul class="web-tags"><li>Branding</li><li>UX/UI</li><li>SEO</li><li data-i18n="w.tg.book">WhatsApp booking</li></ul>
-        <a class="web-go" href="https://lidiane-gomes-estetica.vercel.app/" target="_blank" rel="noopener"><span data-i18n="w.visit">Visit site</span> <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-      </div>
-    </article>
-    <article class="web" style="--ac:#14B88A" data-reveal>
-      <a class="web-shot" href="https://lk-servicos-site.vercel.app/" target="_blank" rel="noopener" aria-label="LK Serviços: open site">
-        <div class="web-desk"><div class="web-bar"><i></i><i></i><i></i><span>lk-servicos-site.vercel.app</span></div><img src="assets/img/sites/lk-desk.jpg" alt="LK Serviços home page on desktop" loading="lazy" width="1200" height="750"></div>
-        <div class="web-mob"><img src="assets/img/sites/lk-mob.jpg" alt="LK Serviços home page on mobile" loading="lazy" width="390" height="844"></div>
-      </a>
-      <div class="web-body">
-        <p class="ek" data-i18n="w.lk.t"></p>
-        <h3>LK Serviços</h3>
-        <p class="web-d" data-i18n="w.lk.d"></p>
-        <ul class="web-tags"><li data-i18n="w.tg.pages">6 pages</li><li data-i18n="w.tg.seo">Local SEO</li><li>Storytelling</li><li data-i18n="w.tg.quote">WhatsApp quotes</li></ul>
-        <a class="web-go" href="https://lk-servicos-site.vercel.app/" target="_blank" rel="noopener"><span data-i18n="w.visit">Visit site</span> <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-      </div>
-    </article>
-    <article class="web" style="--ac:#E35B2A" data-reveal>
-      <a class="web-shot" href="https://crossover-creative-site.vercel.app/" target="_blank" rel="noopener" aria-label="Crossover Creative: open site">
-        <div class="web-desk"><div class="web-bar"><i></i><i></i><i></i><span>crossover-creative-site.vercel.app</span></div><img src="assets/img/sites/crossover-desk.jpg" alt="Crossover Creative home page on desktop" loading="lazy" width="1200" height="750"></div>
-        <div class="web-mob"><img src="assets/img/sites/crossover-mob.jpg" alt="Crossover Creative home page on mobile" loading="lazy" width="390" height="844"></div>
-      </a>
-      <div class="web-body">
-        <p class="ek" data-i18n="w.cc.t"></p>
-        <h3>Crossover Creative</h3>
-        <p class="web-d" data-i18n="w.cc.d"></p>
-        <ul class="web-tags"><li>EN / PT</li><li data-i18n="w.tg.calc">Pricing calculator</li><li>Portfolio</li><li>GSAP</li></ul>
-        <a class="web-go" href="https://crossover-creative-site.vercel.app/" target="_blank" rel="noopener"><span data-i18n="w.visit">Visit site</span> <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-      </div>
-    </article>
-    </div>
-  </div>
-</section>
-
-<section class="sec wrap" id="video">
-  <p class="eyebrow" data-reveal data-i18n="v.eyebrow">Video</p>
-  <h2 class="sec-h" data-reveal data-i18n="v.title">Video editing</h2>
-  <p class="lede" data-reveal data-i18n="v.lede">Editing for health and business brands.</p>
-  <div class="vids">
-    <article class="vid vid-live" data-reveal>
-        <div class="timeline">
-          <div class="viewer"><video id="tmeVid" src="assets/video/tme.mp4" poster="assets/video/tme-poster.jpg" muted loop playsinline preload="metadata" aria-label="TME Telemedicina Cardiológica logo animation"></video><span class="rec"><i></i>PLAY</span><button type="button" class="snd" id="tmeSnd" aria-pressed="false" aria-label="Turn sound on"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5 6 9H2v6h4l5 4z"/><path class="w" d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/><path class="x" d="m17 9 6 6M23 9l-6 6"/></svg></button><span class="tc" id="tmeTc">00:00:00:00</span></div>
-          <div class="tracks"><div class="trk v"><i style="--w:28%"></i><i style="--w:18%"></i><i style="--w:34%"></i><i style="--w:14%"></i></div><div class="trk a"><i style="--w:62%"></i><i style="--w:32%"></i></div><span class="head" id="tmeHead"></span></div>
-        </div>
-        <div class="vid-body"><p class="eyebrow" data-i18n="v.tme.tag">Digital health</p><h3>TME Telemedicina</h3><p data-i18n="v.tme.d2">Logo animation for a cardiology telemedicine company: a heartbeat line drawn out of a digital grid.</p></div>
-      </article>
-    <article class="vid" data-reveal>
-      <div class="timeline alt" aria-hidden="true">
-        <div class="viewer"><span class="rec"><i></i>REC</span><span class="playb"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><span class="tc" data-tc>00:00:00:00</span></div>
-        <div class="tracks"><div class="trk v"><i style="--w:20%"></i><i style="--w:36%"></i><i style="--w:22%"></i><i style="--w:16%"></i></div><div class="trk a"><i style="--w:44%"></i><i style="--w:50%"></i></div><span class="head"></span></div>
-      </div>
-      <div class="vid-body"><p class="eyebrow" data-i18n="v.gn.tag">Business management</p><h3>Gestão Negócios</h3><p data-i18n="v.gn.d">Video editing for a business management company's communication.</p></div>
-    </article>
-  </div>
-</section>
-
-<section class="sec how" id="how">
-  <div class="wrap">
-    <div class="sh"><p class="eyebrow" data-reveal data-i18n="cap.eyebrow">How I work</p><h2 class="sec-h" data-reveal data-i18n="cap.title">One system, four disciplines</h2><p class="lede" data-reveal data-i18n="cap.lede">The same loop runs through every project.</p></div>
-    <div class="caps">
-      <article class="cap" data-reveal style="--k:var(--k-p)">
-        <div class="cap-vis" aria-hidden="true"><div class="cv-app"><span class="bar"></span><span class="tile"></span><span class="tile"></span><span class="tile"></span><span class="btn-s"></span></div></div>
-        <h3 data-i18n="cap.p.t">Product</h3><p data-i18n="cap.p.d">Discovery, prioritisation and delivery of web and mobile products.</p>
-        <ul class="chips"><li>Discovery</li><li>Roadmap &amp; backlog</li><li>Marketplace</li><li>Mobile apps</li><li>UX/UI</li></ul>
-      </article>
-      <article class="cap" data-reveal style="--k:var(--k-r)">
-        <div class="cap-vis" aria-hidden="true"><div class="cv-heat"><span class="h1"></span><span class="h2"></span><span class="h3"></span><span class="cur"></span></div></div>
-        <h3 data-i18n="cap.r.t">Research &amp; UX</h3><p data-i18n="cap.r.d">User tests, heatmaps and session recordings.</p>
-        <ul class="chips"><li>User testing</li><li>Heatmaps</li><li>Microsoft Clarity</li><li>Session recordings</li><li>Usability</li></ul>
-      </article>
-      <article class="cap" data-reveal style="--k:var(--k-d)">
-        <div class="cap-vis" aria-hidden="true"><div class="cv-chart"><svg viewBox="0 0 120 60" preserveAspectRatio="none"><path class="area" d="M0 50 L15 42 L30 45 L45 30 L60 34 L75 20 L90 24 L105 10 L120 14 L120 60 L0 60Z"/><path class="line" d="M0 50 L15 42 L30 45 L45 30 L60 34 L75 20 L90 24 L105 10 L120 14"/></svg><span class="pt"></span></div></div>
-        <h3 data-i18n="cap.d.t">Data</h3><p data-i18n="cap.d.d">Dashboards and data visualisation.</p>
-        <ul class="chips"><li>Power BI</li><li>SQL</li><li>Metabase</li><li>Tableau</li><li>Data viz</li></ul>
-      </article>
-      <article class="cap" data-reveal style="--k:var(--k-o)">
-        <div class="cap-vis" aria-hidden="true"><div class="cv-gantt"><i style="--a:0%;--w:40%"></i><i style="--a:25%;--w:35%"></i><i style="--a:50%;--w:30%"></i><i style="--a:62%;--w:38%"></i></div></div>
-        <h3 data-i18n="cap.o.t">Delivery &amp; Operations</h3><p data-i18n="cap.o.d">Project governance, OKRs, supply chain and multi-site operations.</p>
-        <ul class="chips"><li>Project management</li><li>OKRs</li><li>Supply chain</li><li>Dynamics 365</li><li>Multi-site ops</li></ul>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="sec career" id="career">
-  <div class="wrap">
-    <div class="sh"><p class="eyebrow" data-reveal data-i18n="career.eyebrow">Career map</p><h2 class="sec-h" data-reveal data-i18n="career.title">Seven years on one timeline</h2><p class="lede" data-reveal data-i18n="career.lede">Roles as bars, qualifications as milestones.</p></div>
-    <ul class="legend" aria-label="Legend">
-      <li style="--k:var(--k-p)" data-i18n="career.legend.p">Product &amp; tech</li>
-      <li style="--k:var(--k-o)" data-i18n="career.legend.o">Operations</li>
-      <li style="--k:var(--k-d)" data-i18n="career.legend.d">Data &amp; public sector</li>
-      <li style="--k:var(--k-c)" data-i18n="career.legend.c">Consulting &amp; business</li>
-    </ul>
-    <div class="gantt-wrap" data-reveal><div class="gantt" id="gantt"></div></div>
-    <ol class="mtl" id="mtl"></ol>
-    <div class="gdetail" id="gdetail" aria-live="polite"></div>
-  </div>
-</section>
-
-<section class="sec edu-sec" id="education">
-  <div class="wrap">
-    <div class="sh"><p class="eyebrow" data-reveal data-i18n="pill.eyebrow">Education</p><h2 class="sec-h" data-reveal data-i18n="pill.title">Three disciplines, one profile</h2></div>
-    <div class="pillars" id="pillars"></div>
-    <div class="langrow" data-reveal>
-      <h3 class="side-h" data-i18n="lang.title">Languages</h3>
-      <div class="langs">
-        <div class="lr"><span data-i18n="lang.pt">Portuguese</span><span class="bar"><i style="--v:100%"></i></span><span class="lv" data-i18n="lv.native">Native</span></div>
-        <div class="lr"><span data-i18n="lang.es">Spanish</span><span class="bar"><i style="--v:100%"></i></span><span class="lv" data-i18n="lv.native">Native</span></div>
-        <div class="lr"><span data-i18n="lang.en">English</span><span class="bar"><i style="--v:88%"></i></span><span class="lv" data-i18n="lv.pro">Professional</span></div>
-        <div class="lr"><span data-i18n="lang.fr">French</span><span class="bar"><i style="--v:55%"></i></span><span class="lv" data-i18n="lv.int">Intermediate</span></div>
-        <div class="lr"><span data-i18n="lang.de">German</span><span class="bar"><i style="--v:20%"></i></span><span class="lv" data-i18n="lv.basic">Basic</span></div>
-      </div>
+    <div class="sh"><p class="eyebrow" data-reveal data-i18n="hub.eyebrow">Explore</p><h2 class="sec-h" data-reveal data-i18n="hub.title">Pick a chapter</h2></div>
+    <div class="hub-grid">
+      <a class="hc2 hc2-work" href="/work" data-reveal><span class="hc2-n">01</span><span class="hc2-vis" aria-hidden="true"></span><span class="hc2-t" data-i18n="pg.work.t"></span><span class="hc2-l" data-i18n="pg.work.s"></span><span class="hc2-go" aria-hidden="true">→</span></a>
+      <a class="hc2 hc2-design" href="/design" data-reveal><span class="hc2-n">02</span><span class="hc2-vis" aria-hidden="true"></span><span class="hc2-t" data-i18n="pg.design.t"></span><span class="hc2-l" data-i18n="pg.design.s"></span><span class="hc2-go" aria-hidden="true">→</span></a>
+      <a class="hc2 hc2-sites" href="/sites" data-reveal><span class="hc2-n">03</span><span class="hc2-vis" aria-hidden="true"></span><span class="hc2-t" data-i18n="pg.sites.t"></span><span class="hc2-l" data-i18n="pg.sites.s"></span><span class="hc2-go" aria-hidden="true">→</span></a>
+      <a class="hc2 hc2-video" href="/video" data-reveal><span class="hc2-n">04</span><span class="hc2-vis" aria-hidden="true"></span><span class="hc2-t" data-i18n="pg.video.t"></span><span class="hc2-l" data-i18n="pg.video.s"></span><span class="hc2-go" aria-hidden="true">→</span></a>
+      <a class="hc2 hc2-career" href="/career" data-reveal><span class="hc2-n">05</span><span class="hc2-vis" aria-hidden="true"></span><span class="hc2-t" data-i18n="pg.career.t"></span><span class="hc2-l" data-i18n="pg.career.s"></span><span class="hc2-go" aria-hidden="true">→</span></a>
     </div>
   </div>
 </section>

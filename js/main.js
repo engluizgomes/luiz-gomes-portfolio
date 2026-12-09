@@ -99,7 +99,7 @@ function renderGantt(){
       d.innerHTML=`<p class="ek"><span class="kdot" style="--k:${PK[s.p]}"></span>${t("career.study")} · ${t("pl."+s.p+".t")}</p><h4>${esc(L(s.t))}</h4><p>${t("pl."+s.p+".d")}</p><a class="btn ghost" href="#education">${t("pill.eyebrow")} →</a>`;return}
     const st=id==="fusion"?fusionStory:STORIES.find(x=>x.id===id);if(!st)return;
     const w=T.work.find(x=>x.story===id);
-    d.innerHTML=`<p class="ek"><span class="kdot" style="--k:${K[w.kind]}"></span>${esc(st.org)} · ${esc(L(st.role))} · ${esc(L(st.when))}</p><h4>${esc(L(st.t))}</h4><p>${esc(L(st.s))}</p><a class="btn ghost" href="${id==="fusion"?"#fusion":"#s-"+id}">${t("st.read")} →</a>`;
+    d.innerHTML=`<p class="ek"><span class="kdot" style="--k:${K[w.kind]}"></span>${esc(st.org)} · ${esc(L(st.role))} · ${esc(L(st.when))}</p><h4>${esc(L(st.t))}</h4><p>${esc(L(st.s))}</p><a class="btn ghost" href="/work${id==="fusion"?"#fusion":"#s-"+id}">${t("st.read")} →</a>`;
   };
   g.onclick=e=>{const b=e.target.closest(".g-bar,.g-ms,.g-span");if(!b)return;pick(b.dataset.story||("study"+b.dataset.study))};
   g.onkeydown=e=>{const b=e.target.closest(".g-span");if(b&&(e.key==="Enter"||e.key===" ")){e.preventDefault();pick("study"+b.dataset.study)}};
@@ -131,7 +131,7 @@ function setLang(l){
 $$("[data-set-lang]").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.setLang)));
 
 /* ---------- theme ---------- */
-$("#themeBtn").addEventListener("click",()=>{
+$("#themeBtn")?.addEventListener("click",()=>{
   const dark=root.dataset.theme?root.dataset.theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches;
   root.dataset.theme=dark?"light":"dark";
   try{localStorage.setItem("lg-theme",root.dataset.theme)}catch(e){}
@@ -177,7 +177,7 @@ const step=d=>{idx=(idx+d+set.imgs.length)%set.imgs.length;show()};
 $("#lbPrev").onclick=()=>step(-1);$("#lbNext").onclick=()=>step(1);$("#lbX").onclick=()=>lb.close();
 lb.addEventListener("click",e=>{if(e.target===lb)lb.close()});
 lb.addEventListener("keydown",e=>{if(!set)return;if(e.key==="ArrowRight")step(1);if(e.key==="ArrowLeft")step(-1)});
-$("#dgrid").addEventListener("click",e=>{const c=e.target.closest(".dc");if(!c)return;const k=CASES[+c.dataset.i];
+$("#dgrid")?.addEventListener("click",e=>{const c=e.target.closest(".dc");if(!c)return;const k=CASES[+c.dataset.i];
   open({t:k.c,s:`${k.sec[lang]} · ${k.cat.map(x=>t(CAT[x])).join(" · ")}`,imgs:imgs(k)},0)});
 const fusionSet=()=>({t:"Fusion Clinic",s:"UX/UI · Figma",imgs:["assets/img/fusion-desktop-room.jpg","assets/img/fusion-desktop-gallery.jpg","assets/img/fusion-mobile-search.jpg","assets/img/fusion-mobile-room.jpg","assets/img/fusion-mobile-book.jpg","assets/img/fusion-email.jpg","assets/work/fusion-clinic-uxui-01.jpg","assets/work/fusion-clinic-social-01.jpg"]});
 ["#openFusion","#openFusion2","#openFusion3"].forEach(id=>{const b=$(id);if(b)b.addEventListener("click",()=>open(fusionSet(),0))});
@@ -189,7 +189,7 @@ $$(".copy").forEach(b=>b.addEventListener("click",()=>{
   const fallback=()=>{const v=b.parentElement.querySelector(".v");const r=document.createRange();r.selectNodeContents(v);const s=getSelection();s.removeAllRanges();s.addRange(r);done()};
   try{navigator.clipboard.writeText(b.dataset.copy).then(done,fallback)}catch(e){fallback()}
 }));
-$("#cForm").addEventListener("submit",e=>{
+$("#cForm")?.addEventListener("submit",e=>{
   e.preventDefault();
   const n=$("#cName").value.trim(),m=$("#cEmail").value.trim(),msg=$("#cMsg").value.trim(),note=$("#cNote");
   if(!n||!/^\S+@\S+\.\S+$/.test(m)||!msg){note.textContent=t("c.err");return}
@@ -315,7 +315,7 @@ function renderMtl(){
   const items=[...TIMELINE.work].sort((a,b)=>(b.b??9999)-(a.b??9999)||b.a-a.a);
   el.innerHTML=items.map(w=>{const st=w.story==="fusion"?{t:{en:t("fc.st"),pt:t("fc.st")},role:{en:t("fc.role.v"),pt:t("fc.role.v")}}:(STORIES.find(x=>x.id===w.story)||{});
     const yrs=`${f(w.a)} – ${w.b?f(w.b):t("career.now")}`;
-    return `<li style="--k:${K[w.kind]}"><a href="${w.story==="fusion"?"#fusion":"#s-"+w.story}"><span class="my">${yrs}</span><span class="mo"><b>${esc(w.org)}</b><small>${esc(L(st.role)||"")}</small><em>${esc(L(st.t)||"")}</em></span><span class="ma">→</span></a></li>`}).join("");
+    return `<li style="--k:${K[w.kind]}"><a href="/work${w.story==="fusion"?"#fusion":"#s-"+w.story}"><span class="my">${yrs}</span><span class="mo"><b>${esc(w.org)}</b><small>${esc(L(st.role)||"")}</small><em>${esc(L(st.t)||"")}</em></span><span class="ma">→</span></a></li>`}).join("");
 }
 
 applyLang();
@@ -323,6 +323,7 @@ applyLang();
 /* ---------- motion ---------- */
 if(!window.gsap||!window.ScrollTrigger||reduce)return;
 gsap.registerPlugin(ScrollTrigger);
+gsap.config({nullTargetWarn:false});
 
 if(window.Lenis){
   const lenis=new Lenis({duration:1.1,smoothWheel:true});window.lenis=lenis;
@@ -392,7 +393,7 @@ $$(".story").forEach(st=>{
 gsap.from(".cv-gantt i",{scaleX:0,transformOrigin:"left",duration:.9,stagger:.1,ease:"power3.out",scrollTrigger:{trigger:".caps",start:"top 85%",once:true}});
 gsap.from(".cv-chart .line",{strokeDasharray:400,strokeDashoffset:400,duration:1.6,ease:"power2.out",scrollTrigger:{trigger:".caps",start:"top 85%",once:true}});
 /* career map: bars draw in on the timeline */
-ScrollTrigger.create({trigger:"#gantt",start:"top 85%",once:true,onEnter:()=>{
+if($("#gantt"))ScrollTrigger.create({trigger:"#gantt",start:"top 85%",once:true,onEnter:()=>{
   gsap.from("#gantt .g-bar",{scaleX:0,duration:1,stagger:.08,ease:"power3.out"});
   gsap.from("#gantt .g-ms,#gantt .g-span",{opacity:0,scale:0,duration:.5,stagger:.06,delay:.5,ease:"back.out(2)"});
 }});

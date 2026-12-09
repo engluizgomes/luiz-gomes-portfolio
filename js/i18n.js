@@ -218,9 +218,9 @@ window.STORIES = [
    k:"12+", kl:{en:"states",pt:"estados"}},
   {id:"snl", org:"SNL Commercial Services", kind:"o", vis:"sites", when:"2025–2026", where:{en:"Melbourne, Australia",pt:"Melbourne, Austrália"},
    role:{en:"Operations Supervisor / Manager",pt:"Supervisor / Gerente de Operações"},
-   t:{en:"Twelve sites, one standard",pt:"Doze sites, um só padrão"},
+   t:{en:"Sixteen sites, one standard",pt:"Dezesseis sites, um só padrão"},
    s:{en:"Running service operations across 16 commercial sites in Melbourne, with a large team, tight rosters and the same quality bar everywhere.",pt:"Operações de serviços em 16 sites comerciais em Melbourne, com equipe grande, escalas apertadas e o mesmo padrão de qualidade em todos."},
-   k:"12+", kl:{en:"sites",pt:"sites"}},
+   k:"16", kl:{en:"sites",pt:"sites"}},
   {id:"origani", org:"Origani", kind:"o", vis:"globe", when:"2024–2025", where:{en:"Melbourne, Australia",pt:"Melbourne, Austrália"},
    role:{en:"Production & Operations Manager",pt:"Gerente de Produção e Operações"},
    t:{en:"Luxury, sourced on three continents",pt:"Luxo com insumos de três continentes"},
@@ -359,3 +359,17 @@ Object.assign(window.I18N.pt,{"nav.sites":"Sites","w.eyebrow":"Sites","w.title":
 "w.cc.t":"Agência criativa · Austrália","w.cc.d":"Site bilíngue da agência criativa que estou construindo na Austrália: serviços, portfólio com filtros, nossa história e uma calculadora de preços que vira pedido de orçamento."});
 Object.assign(window.I18N.en,{"w.tg.book":"WhatsApp booking","w.tg.pages":"6 pages","w.tg.seo":"Local SEO","w.tg.quote":"WhatsApp quotes","w.tg.calc":"Pricing calculator"});
 Object.assign(window.I18N.pt,{"w.tg.book":"Agendamento no WhatsApp","w.tg.pages":"6 páginas","w.tg.seo":"SEO local","w.tg.quote":"Orçamento no WhatsApp","w.tg.calc":"Calculadora de preços"});
+Object.assign(window.I18N.en,{"nav.home":"Home","nav.video":"Video","nav.work":"Projects","pg.next":"Next","pg.cta":"Like what you see? Let's talk.",
+"hub.eyebrow":"Explore","hub.title":"Pick a chapter",
+"pg.work.t":"Projects","pg.work.l":"Products and programmes I led, told as problems and what changed, starting with the Fusion Clinic live case.","pg.work.s":"Fusion Clinic live case and 6 more stories",
+"pg.design.t":"Design","pg.design.l":"Identity, social media and editorial work for clients in health, education, fashion and services.","pg.design.s":"Brand, social and editorial",
+"pg.sites.t":"Websites","pg.sites.l":"From brand to code and launch: hand-written HTML, CSS and JavaScript, live on Vercel.","pg.sites.s":"3 live sites, designed and built",
+"pg.video.t":"Video","pg.video.l":"Editing and motion for health and business brands.","pg.video.s":"Editing and logo animation",
+"pg.career.t":"Career","pg.career.l":"How I work, every role on one timeline, and the education behind it.","pg.career.s":"How I work, timeline and education"});
+Object.assign(window.I18N.pt,{"nav.home":"Início","nav.video":"Vídeo","nav.work":"Projetos","pg.next":"Próxima","pg.cta":"Curtiu? Vamos conversar.",
+"hub.eyebrow":"Explore","hub.title":"Escolha um capítulo",
+"pg.work.t":"Projetos","pg.work.l":"Produtos e programas que liderei, contados pelo problema e pelo que mudou, começando pelo case ao vivo da Fusion Clinic.","pg.work.s":"Case ao vivo da Fusion Clinic e mais 6 histórias",
+"pg.design.t":"Design","pg.design.l":"Identidade visual, social media e editorial para clientes de saúde, educação, moda e serviços.","pg.design.s":"Marca, social e editorial",
+"pg.sites.t":"Sites","pg.sites.l":"Da marca ao código e à publicação: HTML, CSS e JavaScript escritos à mão, no ar pela Vercel.","pg.sites.s":"3 sites no ar, do design ao código",
+"pg.video.t":"Vídeo","pg.video.l":"Edição e motion para marcas de saúde e de negócios.","pg.video.s":"Edição e animação de logo",
+"pg.career.t":"Carreira","pg.career.l":"Como eu trabalho, todos os cargos numa linha do tempo e a formação por trás.","pg.career.s":"Como trabalho, linha do tempo e formação"});
