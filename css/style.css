@@ -1773,3 +1773,13 @@ dialog.lb::backdrop{background:rgba(8,9,11,.92);backdrop-filter:blur(4px)}
 .hub-phone::before{display:none}
 .hub-phone img{position:absolute;inset:auto;left:50%;top:24px;bottom:auto;width:52%;height:auto;object-fit:contain;transform:translateX(-50%) rotate(-3deg);border-radius:22px;border:6px solid #1B1410;box-shadow:0 30px 50px -20px rgba(60,30,10,.5)}
 .hub-c:hover .hub-phone img{transform:translateX(-50%) rotate(0) translateY(-8px)}
+/* v18 — company strip inside the first screen; chapters scroll side by side */
+.hero2 > .marquee{position:absolute;left:0;right:0;bottom:0;z-index:6;background:rgba(255,255,255,.94);border-color:rgba(255,255,255,.4);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.hero2 > .marquee .mq-row span{color:#1B1410}
+.hero2 > .marquee .mq-row i{background:#FF5900}
+@media (min-width:901px){.hero2 .h2-inner{padding-bottom:calc(clamp(24px,5vh,56px) + 58px)}.hero2 .h2-photo{bottom:58px}}
+@media (max-width:900px){.hero2 > .marquee{position:relative;order:9}}
+.hub-mq{margin-top:clamp(28px,4vw,48px)}
+.hub-mq .hub-c.dc{flex:none;width:340px;min-height:540px}
+@media (max-width:600px){.hub-mq .hub-c.dc{width:76vw;min-height:480px}}
+@media (min-width:901px){body:has(.hero2) .h2-talk:not(.is-mini){bottom:84px}}
